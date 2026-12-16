@@ -1,49 +1,117 @@
+<!doctype html>
 <html lang="en">
 
 <head>
     <title>Brandon Gable</title>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brandon Gable, University of Delaware Information Systems student with experience in IT support, endpoint management, and device deployment.">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
-        <nav>
+        <nav aria-label="Main navigation">
             <ul>
                 <li><a href="#resume">Resume</a></li>
                 <li><a href="#projects">Projects</a></li>
             </ul>
         </nav>
-        <div class="flex-container">
-            <img src="Images/Composite Photo Cropped.jpeg" height="400px">
-            <div class="text-container">
+        <div class="intro">
+            <img src="Images/portrait cropped.jpeg" width="2817" height="3152" alt="Portrait of Brandon Gable">
+            <div class="intro-copy">
                 <h1>Brandon Gable</h1>
-                <h2>Computer Science Student at the University of Delaware</h2>
-                <p>Welcome to my website!</p>
-                <a href="https://github.com/brandon-gable" class="button">My GitHub</a>
+                <p class="subtitle">Information Systems student at the University of Delaware</p>
+                <p>I have hands-on experience in IT support, endpoint management, device deployment, and infrastructure upgrades. I’m interested in networking and systems administration.</p>
+                <div class="profile-links">
+                    <a href="https://github.com/brandon-gable" class="button">GitHub</a>
+                    <a href="https://www.linkedin.com/in/brandon-gable/" class="button">LinkedIn</a>
+                </div>
             </div>
         </div>
     </header>
 
-    <section id="resume">
-        <div class="flex-container">
-            <div class="text-container">
-                <h2>Resume</h2>
-                <p>placeholder</p>
-            </div>
-        </div>
-    </section>
+    <main>
+        <section id="resume" aria-labelledby="resume-title">
+            <h2 id="resume-title">Resume</h2>
 
-    <section id="projects">
-        <div class="flex-container">
-            <div class="text-container">
-                <h2>Projects</h2>
-                <p>placeholder</p>
+            <div class="resume-group">
+                <h3>IT Experience</h3>
+                <h4>IT Intern, Siegel JCC</h4>
+                <p class="details">Wilmington, DE · May–August 2025 and January 2026</p>
+                <ul>
+                    <li>Helped install, configure, and maintain computers and software, and resolved hardware and software issues for staff.</li>
+                    <li>Tested Windows 11 deployment and used Microsoft Intune to deploy apps and configurations.</li>
+                    <li>Helped transition server equipment as part of infrastructure upgrades.</li>
+                </ul>
             </div>
-        </div>
-    </section>
+
+            <div class="resume-group">
+                <h3>Education</h3>
+                <h4>University of Delaware</h4>
+                <p>B.S. in Information Systems · Expected May 2028 · GPA 3.46</p>
+                <p>Coursework includes introductory computer science, systems programming, machine organization and assembly language, data structures, and software engineering.</p>
+            </div>
+
+            <div class="resume-group">
+                <h3>Technical Skills</h3>
+                <dl class="skill-list">
+                    <div>
+                        <dt>Operating Systems</dt>
+                        <dd>Windows 11, macOS, Linux</dd>
+                    </div>
+                    <div>
+                        <dt>IT &amp; Infrastructure</dt>
+                        <dd>Microsoft Intune, hardware and software troubleshooting, device deployment, endpoint management</dd>
+                    </div>
+                    <div>
+                        <dt>Programming &amp; Scripting</dt>
+                        <dd>Python, C, C++, TypeScript</dd>
+                    </div>
+                    <div>
+                        <dt>Frameworks &amp; Tools</dt>
+                        <dd>React, Git, Visual Studio Code, Microsoft 365</dd>
+                    </div>
+                </dl>
+            </div>
+
+            <div class="resume-group">
+                <h3>Leadership &amp; Activities</h3>
+                <h4>Phi Mu Alpha Sinfonia, Xi Mu Chapter</h4>
+                <p>President (current) · Historian (Fall 2025–Spring 2026)</p>
+                <h4>University of Delaware Marching Band</h4>
+                <p>Rank leader and tuba player (current)</p>
+            </div>
+
+            <div class="resume-group">
+                <h3>Additional Experience</h3>
+                <h4>Cashier, Giant</h4>
+                <p class="details">Kennett Square, PA · June 2026–Present</p>
+                <h4>Sales Advisor, Best Buy</h4>
+                <p class="details">Wilmington, DE · May–August 2025</p>
+                <p>Helped customers choose technology products and processed sales transactions.</p>
+            </div>
+        </section>
+
+        <section id="projects" aria-labelledby="projects-title">
+            <h2 id="projects-title">Projects</h2>
+            <div class="project-grid">
+                <article>
+                    <h3>SemPlan</h3> <a href="https://github.com/brandon-gable/SemPlan-CISC275">GitHub</a>
+                    <p class="details">Fall 2026</p>
+                    <p>Collaborated on a web application that helps professors and students plan academic semesters. I developed features with React and TypeScript in a team that used Agile practices and Scrum.</p>
+                </article>
+                <article>
+                    <h3>Canvas Calendar to Apple Reminders</h3>
+                    <a href="https://github.com/brandon-gable/CanvasCalendarToAppleReminders">GitHub</a>
+                    <p class="details">Fall 2025</p>
+                    <p>Built a Python script that filters academic deadlines from Canvas iCalendar (.ics) exports and uses AppleScript to create reminders on macOS.</p>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://github.com/brandon-gable/brandon-gable.github.io">Website Source Code</a>
+    </footer>
 </body>
-<footer>
-    <a href="https://github.com/brandon-gable/brandon-gable.github.io">Website Source Code</a>
-</footer>
 </html>
